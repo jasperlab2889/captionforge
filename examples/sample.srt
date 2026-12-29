@@ -1,0 +1,19 @@
+3
+00:00:07,000 --> 00:00:10,500
+Then we can publish the video
+with captions everyone can read.
+
+1
+00:00:01,000 --> 00:00:04,000
+Welcome back to the channel.
+
+2
+00:00:03,700 --> 00:00:06,000
+Today we are fixing these subtitles.
+
+4
+00:00:11,000 --> 00:00:11,000
+
+5
+00:00:12,000 --> 00:00:11,500
+End time fixed.
